@@ -1,0 +1,681 @@
+{
+  "dev_eV_atom": 0.024511461050183314,
+  "historical_eV_atom": 0.023893577930944154,
+  "development": [
+    {
+      "id": "mb-mp-gap-058478",
+      "offset_eV_atom": 0.07705369153808572
+    },
+    {
+      "id": "mb-mp-gap-034438",
+      "offset_eV_atom": 0.00905124525977552
+    },
+    {
+      "id": "mb-mp-gap-075707",
+      "offset_eV_atom": 0.06584579587158146
+    },
+    {
+      "id": "mb-mp-gap-062942",
+      "offset_eV_atom": 0.01603032077637323
+    },
+    {
+      "id": "mb-mp-gap-052356",
+      "offset_eV_atom": 0.067380071153047
+    },
+    {
+      "id": "mb-mp-gap-060576",
+      "offset_eV_atom": 0.04686314893524646
+    },
+    {
+      "id": "mb-mp-gap-088187",
+      "offset_eV_atom": 0.05857930417846635
+    },
+    {
+      "id": "mb-mp-gap-082443",
+      "offset_eV_atom": 0.06014904505337082
+    },
+    {
+      "id": "mb-mp-gap-068291",
+      "offset_eV_atom": 0.06107074152832048
+    },
+    {
+      "id": "mb-mp-gap-070823",
+      "offset_eV_atom": 0.06089060651709044
+    },
+    {
+      "id": "mb-mp-gap-081800",
+      "offset_eV_atom": 0.059838722481688755
+    },
+    {
+      "id": "mb-mp-gap-055185",
+      "offset_eV_atom": 0.06607342672420646
+    },
+    {
+      "id": "mb-mp-gap-066339",
+      "offset_eV_atom": 0.060977097766564015
+    },
+    {
+      "id": "mb-mp-gap-098225",
+      "offset_eV_atom": 0.057330075395100266
+    },
+    {
+      "id": "mb-mp-gap-084084",
+      "offset_eV_atom": 0.0517756923632815
+    },
+    {
+      "id": "mb-mp-gap-090376",
+      "offset_eV_atom": 0.04757045531103543
+    },
+    {
+      "id": "mb-mp-gap-092162",
+      "offset_eV_atom": 0.04988366495971697
+    },
+    {
+      "id": "mb-mp-gap-072391",
+      "offset_eV_atom": 0.0446172746484379
+    },
+    {
+      "id": "mb-mp-gap-035587",
+      "offset_eV_atom": 0.07223456674578799
+    },
+    {
+      "id": "mb-mp-gap-082414",
+      "offset_eV_atom": 0.041299768571427364
+    },
+    {
+      "id": "mb-mp-gap-099385",
+      "offset_eV_atom": 0.03973707147513217
+    },
+    {
+      "id": "mb-mp-gap-105626",
+      "offset_eV_atom": 0.0394828876557618
+    },
+    {
+      "id": "mb-mp-gap-087145",
+      "offset_eV_atom": 0.03883771038492689
+    },
+    {
+      "id": "mb-mp-gap-090418",
+      "offset_eV_atom": 0.03619564448803647
+    },
+    {
+      "id": "mb-mp-gap-075117",
+      "offset_eV_atom": 0.03511028835571217
+    },
+    {
+      "id": "mb-mp-gap-025247",
+      "offset_eV_atom": 0.03710709008300839
+    },
+    {
+      "id": "mb-mp-gap-071651",
+      "offset_eV_atom": 0.03276743104573665
+    },
+    {
+      "id": "mb-mp-gap-104326",
+      "offset_eV_atom": 0.03444513089834267
+    },
+    {
+      "id": "mb-mp-gap-090595",
+      "offset_eV_atom": 0.03522887225219673
+    },
+    {
+      "id": "mb-mp-gap-103268",
+      "offset_eV_atom": 0.033746845940431314
+    },
+    {
+      "id": "mb-mp-gap-100332",
+      "offset_eV_atom": 0.03207256072143494
+    },
+    {
+      "id": "mb-mp-gap-064340",
+      "offset_eV_atom": 0.04632591081054693
+    },
+    {
+      "id": "mb-mp-gap-070154",
+      "offset_eV_atom": 0.03195287368408195
+    },
+    {
+      "id": "mb-mp-gap-105747",
+      "offset_eV_atom": 0.03190254446044882
+    },
+    {
+      "id": "mb-mp-gap-063509",
+      "offset_eV_atom": 0.03312980908691365
+    },
+    {
+      "id": "mb-mp-gap-086767",
+      "offset_eV_atom": 0.030481698486326536
+    },
+    {
+      "id": "mb-mp-gap-084825",
+      "offset_eV_atom": 0.03146305130533911
+    },
+    {
+      "id": "mb-mp-gap-048238",
+      "offset_eV_atom": 0.02520237359130917
+    },
+    {
+      "id": "mb-mp-gap-080035",
+      "offset_eV_atom": 0.029997115071211056
+    },
+    {
+      "id": "mb-mp-gap-088264",
+      "offset_eV_atom": 0.030375112248534286
+    },
+    {
+      "id": "mb-mp-gap-083702",
+      "offset_eV_atom": 0.0250757115641278
+    },
+    {
+      "id": "mb-mp-gap-094048",
+      "offset_eV_atom": 0.0300302964257817
+    },
+    {
+      "id": "mb-mp-gap-064452",
+      "offset_eV_atom": 0.030964624795405626
+    },
+    {
+      "id": "mb-mp-gap-068177",
+      "offset_eV_atom": 0.03002032971232005
+    },
+    {
+      "id": "mb-mp-gap-073107",
+      "offset_eV_atom": 0.026860647107177726
+    },
+    {
+      "id": "mb-mp-gap-083890",
+      "offset_eV_atom": 0.026937620014105157
+    },
+    {
+      "id": "mb-mp-gap-089546",
+      "offset_eV_atom": 0.026662503116977376
+    },
+    {
+      "id": "mb-mp-gap-096167",
+      "offset_eV_atom": 0.028961685596923026
+    },
+    {
+      "id": "mb-mp-gap-087041",
+      "offset_eV_atom": 0.02870669103955059
+    },
+    {
+      "id": "mb-mp-gap-103218",
+      "offset_eV_atom": 0.02502075350464139
+    },
+    {
+      "id": "mb-mp-gap-048179",
+      "offset_eV_atom": 0.04176324788330099
+    },
+    {
+      "id": "mb-mp-gap-040529",
+      "offset_eV_atom": 0.027665714350586512
+    },
+    {
+      "id": "mb-mp-gap-067649",
+      "offset_eV_atom": 0.0272752974316397
+    },
+    {
+      "id": "mb-mp-gap-082404",
+      "offset_eV_atom": 0.026724872516392217
+    },
+    {
+      "id": "mb-mp-gap-078310",
+      "offset_eV_atom": 0.024989713959281623
+    },
+    {
+      "id": "mb-mp-gap-066850",
+      "offset_eV_atom": 0.026442636807455067
+    },
+    {
+      "id": "mb-mp-gap-103253",
+      "offset_eV_atom": 0.026299044545085692
+    },
+    {
+      "id": "mb-mp-gap-086162",
+      "offset_eV_atom": 0.026238073666585926
+    },
+    {
+      "id": "mb-mp-gap-063851",
+      "offset_eV_atom": 0.026065935452474598
+    },
+    {
+      "id": "mb-mp-gap-064751",
+      "offset_eV_atom": 0.02606164391805077
+    },
+    {
+      "id": "mb-mp-gap-064706",
+      "offset_eV_atom": 0.026057829220785145
+    },
+    {
+      "id": "mb-mp-gap-069169",
+      "offset_eV_atom": 0.02591191705037499
+    },
+    {
+      "id": "mb-mp-gap-065235",
+      "offset_eV_atom": 0.025842775662435535
+    },
+    {
+      "id": "mb-mp-gap-103149",
+      "offset_eV_atom": 0.02500621435302719
+    },
+    {
+      "id": "mb-mp-gap-091254",
+      "offset_eV_atom": 0.02558294309814446
+    },
+    {
+      "id": "mb-mp-gap-087977",
+      "offset_eV_atom": 0.024726166822509832
+    },
+    {
+      "id": "mb-mp-gap-083017",
+      "offset_eV_atom": 0.025350835039063213
+    },
+    {
+      "id": "mb-mp-gap-066533",
+      "offset_eV_atom": 0.027225738612399297
+    },
+    {
+      "id": "mb-mp-gap-066752",
+      "offset_eV_atom": 0.02137179816894541
+    },
+    {
+      "id": "mb-mp-gap-078025",
+      "offset_eV_atom": 0.024400532886012627
+    },
+    {
+      "id": "mb-mp-gap-059216",
+      "offset_eV_atom": 0.025156163439830515
+    },
+    {
+      "id": "mb-mp-gap-088351",
+      "offset_eV_atom": 0.023973997064208774
+    },
+    {
+      "id": "mb-mp-gap-056470",
+      "offset_eV_atom": 0.017336196800318504
+    },
+    {
+      "id": "mb-mp-gap-106075",
+      "offset_eV_atom": 0.022265076465086686
+    },
+    {
+      "id": "mb-mp-gap-085102",
+      "offset_eV_atom": 0.023175954462889337
+    },
+    {
+      "id": "mb-mp-gap-077806",
+      "offset_eV_atom": 0.018845270284179705
+    },
+    {
+      "id": "mb-mp-gap-103458",
+      "offset_eV_atom": 0.021898333544786652
+    },
+    {
+      "id": "mb-mp-gap-039767",
+      "offset_eV_atom": 0.025273993845853937
+    },
+    {
+      "id": "mb-mp-gap-064661",
+      "offset_eV_atom": 0.023764292961423905
+    },
+    {
+      "id": "mb-mp-gap-055629",
+      "offset_eV_atom": 0.03881789839228311
+    },
+    {
+      "id": "mb-mp-gap-071382",
+      "offset_eV_atom": 0.020757798765471236
+    },
+    {
+      "id": "mb-mp-gap-058481",
+      "offset_eV_atom": 0.028280573250965446
+    },
+    {
+      "id": "mb-mp-gap-083266",
+      "offset_eV_atom": 0.02137964502144918
+    },
+    {
+      "id": "mb-mp-gap-072402",
+      "offset_eV_atom": 0.020333627980550162
+    },
+    {
+      "id": "mb-mp-gap-089061",
+      "offset_eV_atom": 0.021687524726562657
+    },
+    {
+      "id": "mb-mp-gap-085445",
+      "offset_eV_atom": 0.01999721026953072
+    },
+    {
+      "id": "mb-mp-gap-059334",
+      "offset_eV_atom": 0.029236206125823117
+    },
+    {
+      "id": "mb-mp-gap-072708",
+      "offset_eV_atom": 0.018815288528645446
+    },
+    {
+      "id": "mb-mp-gap-053492",
+      "offset_eV_atom": 0.017047835594732774
+    },
+    {
+      "id": "mb-mp-gap-069148",
+      "offset_eV_atom": 0.02046096279296883
+    },
+    {
+      "id": "mb-mp-gap-067262",
+      "offset_eV_atom": 0.028140341942238578
+    },
+    {
+      "id": "mb-mp-gap-075827",
+      "offset_eV_atom": 0.020330203364743227
+    },
+    {
+      "id": "mb-mp-gap-098307",
+      "offset_eV_atom": 0.019310233507048302
+    },
+    {
+      "id": "mb-mp-gap-058759",
+      "offset_eV_atom": 0.024622389214354
+    },
+    {
+      "id": "mb-mp-gap-055624",
+      "offset_eV_atom": 0.03109431074625668
+    },
+    {
+      "id": "mb-mp-gap-051640",
+      "offset_eV_atom": 0.03384784642862737
+    },
+    {
+      "id": "mb-mp-gap-078611",
+      "offset_eV_atom": 0.019722092040165506
+    },
+    {
+      "id": "mb-mp-gap-059689",
+      "offset_eV_atom": 0.020526086451418735
+    },
+    {
+      "id": "mb-mp-gap-078425",
+      "offset_eV_atom": 0.020016503649553208
+    },
+    {
+      "id": "mb-mp-gap-066648",
+      "offset_eV_atom": 0.027117097113329436
+    },
+    {
+      "id": "mb-mp-gap-043356",
+      "offset_eV_atom": 0.02014543335693375
+    },
+    {
+      "id": "mb-mp-gap-037569",
+      "offset_eV_atom": 0.0491158048818221
+    },
+    {
+      "id": "mb-mp-gap-084548",
+      "offset_eV_atom": 0.016716342822265418
+    },
+    {
+      "id": "mb-mp-gap-089644",
+      "offset_eV_atom": 0.018515191264647513
+    },
+    {
+      "id": "mb-mp-gap-083233",
+      "offset_eV_atom": 0.018767936109211902
+    },
+    {
+      "id": "mb-mp-gap-102532",
+      "offset_eV_atom": 0.01765171508789054
+    },
+    {
+      "id": "mb-mp-gap-076923",
+      "offset_eV_atom": 0.018547260969102197
+    },
+    {
+      "id": "mb-mp-gap-083592",
+      "offset_eV_atom": 0.018330335371500084
+    },
+    {
+      "id": "mb-mp-gap-076943",
+      "offset_eV_atom": 0.018837172229412502
+    },
+    {
+      "id": "mb-mp-gap-047647",
+      "offset_eV_atom": 0.0425240863046179
+    },
+    {
+      "id": "mb-mp-gap-077537",
+      "offset_eV_atom": 0.01769497905436168
+    },
+    {
+      "id": "mb-mp-gap-059840",
+      "offset_eV_atom": 0.02074075655713159
+    },
+    {
+      "id": "mb-mp-gap-075033",
+      "offset_eV_atom": 0.017502069029540657
+    },
+    {
+      "id": "mb-mp-gap-085575",
+      "offset_eV_atom": 0.017921784943575325
+    },
+    {
+      "id": "mb-mp-gap-089909",
+      "offset_eV_atom": 0.01808321711669869
+    },
+    {
+      "id": "mb-mp-gap-072036",
+      "offset_eV_atom": 0.01688091285169868
+    },
+    {
+      "id": "mb-mp-gap-078492",
+      "offset_eV_atom": 0.01681742447574308
+    },
+    {
+      "id": "mb-mp-gap-071528",
+      "offset_eV_atom": 0.0041462386290147535
+    },
+    {
+      "id": "mb-mp-gap-079969",
+      "offset_eV_atom": 0.0146784059164764
+    },
+    {
+      "id": "mb-mp-gap-091106",
+      "offset_eV_atom": 0.01626150209350463
+    },
+    {
+      "id": "mb-mp-gap-101221",
+      "offset_eV_atom": 0.015933712662111077
+    },
+    {
+      "id": "mb-mp-gap-078633",
+      "offset_eV_atom": 0.017304253237304223
+    },
+    {
+      "id": "mb-mp-gap-074661",
+      "offset_eV_atom": 0.015329141742756569
+    },
+    {
+      "id": "mb-mp-gap-065537",
+      "offset_eV_atom": 0.025494143074745068
+    },
+    {
+      "id": "mb-mp-gap-084483",
+      "offset_eV_atom": 0.01693957943603497
+    },
+    {
+      "id": "mb-mp-gap-067534",
+      "offset_eV_atom": 0.014989633686115944
+    },
+    {
+      "id": "mb-mp-gap-086933",
+      "offset_eV_atom": 0.016803444292720293
+    },
+    {
+      "id": "mb-mp-gap-038305",
+      "offset_eV_atom": 0.037831997604071965
+    },
+    {
+      "id": "mb-mp-gap-069316",
+      "offset_eV_atom": 0.012995161819457923
+    },
+    {
+      "id": "mb-mp-gap-089118",
+      "offset_eV_atom": 0.01636496418660638
+    },
+    {
+      "id": "mb-mp-gap-073658",
+      "offset_eV_atom": 0.01610606467407205
+    },
+    {
+      "id": "mb-mp-gap-072396",
+      "offset_eV_atom": 0.03340356034140868
+    },
+    {
+      "id": "mb-mp-gap-074363",
+      "offset_eV_atom": 0.01592354398903595
+    },
+    {
+      "id": "mb-mp-gap-103708",
+      "offset_eV_atom": 0.013888717594110034
+    },
+    {
+      "id": "mb-mp-gap-085453",
+      "offset_eV_atom": 0.015026324300536409
+    },
+    {
+      "id": "mb-mp-gap-040312",
+      "offset_eV_atom": 0.03797337982147919
+    },
+    {
+      "id": "mb-mp-gap-074060",
+      "offset_eV_atom": 0.015630588394301093
+    },
+    {
+      "id": "mb-mp-gap-100312",
+      "offset_eV_atom": 0.015322543446859349
+    },
+    {
+      "id": "mb-mp-gap-087897",
+      "offset_eV_atom": 0.013604598810221802
+    },
+    {
+      "id": "mb-mp-gap-076829",
+      "offset_eV_atom": 0.015182288749302053
+    },
+    {
+      "id": "mb-mp-gap-040708",
+      "offset_eV_atom": 0.014998307574055403
+    },
+    {
+      "id": "mb-mp-gap-101270",
+      "offset_eV_atom": 0.014926941151935935
+    },
+    {
+      "id": "mb-mp-gap-050011",
+      "offset_eV_atom": -0.01650821147792314
+    },
+    {
+      "id": "mb-mp-gap-066428",
+      "offset_eV_atom": 0.015388809456805319
+    },
+    {
+      "id": "mb-mp-gap-099670",
+      "offset_eV_atom": 0.01383891300862583
+    },
+    {
+      "id": "mb-mp-gap-088582",
+      "offset_eV_atom": 0.0144034452400712
+    },
+    {
+      "id": "mb-mp-gap-076939",
+      "offset_eV_atom": 0.01265884996177924
+    },
+    {
+      "id": "mb-mp-gap-102189",
+      "offset_eV_atom": 0.013621772161870993
+    },
+    {
+      "id": "mb-mp-gap-102460",
+      "offset_eV_atom": 0.010059927903077082
+    },
+    {
+      "id": "mb-mp-gap-032678",
+      "offset_eV_atom": 0.060618689047241325
+    },
+    {
+      "id": "mb-mp-gap-085391",
+      "offset_eV_atom": 0.01348246513549789
+    },
+    {
+      "id": "mb-mp-gap-061311",
+      "offset_eV_atom": 0.015306091275663292
+    },
+    {
+      "id": "mb-mp-gap-075661",
+      "offset_eV_atom": 0.013513320696288744
+    },
+    {
+      "id": "mb-mp-gap-069403",
+      "offset_eV_atom": 0.017010636444622307
+    },
+    {
+      "id": "mb-mp-gap-078660",
+      "offset_eV_atom": 0.023893577930944154
+    },
+    {
+      "id": "mb-mp-gap-090190",
+      "offset_eV_atom": 0.012368778315430262
+    },
+    {
+      "id": "mb-mp-gap-096777",
+      "offset_eV_atom": 0.013391013717853895
+    },
+    {
+      "id": "mb-mp-gap-084690",
+      "offset_eV_atom": 0.013321126247560322
+    },
+    {
+      "id": "mb-mp-gap-090521",
+      "offset_eV_atom": 0.013302231813964838
+    },
+    {
+      "id": "mb-mp-gap-049761",
+      "offset_eV_atom": 0.03803811044711214
+    },
+    {
+      "id": "mb-mp-gap-078173",
+      "offset_eV_atom": 0.010849147432686834
+    },
+    {
+      "id": "mb-mp-gap-046518",
+      "offset_eV_atom": 0.01084098570775005
+    },
+    {
+      "id": "mb-mp-gap-040915",
+      "offset_eV_atom": 0.006305933564583199
+    },
+    {
+      "id": "mb-mp-gap-072936",
+      "offset_eV_atom": 0.0017114634228523329
+    },
+    {
+      "id": "mb-mp-gap-080311",
+      "offset_eV_atom": 0.012571494816197237
+    },
+    {
+      "id": "mb-mp-gap-082517",
+      "offset_eV_atom": 0.011049056745604524
+    },
+    {
+      "id": "mb-mp-gap-090443",
+      "offset_eV_atom": 0.008834839024657093
+    },
+    {
+      "id": "mb-mp-gap-060247",
+      "offset_eV_atom": 0.017607192019777784
+    }
+  ],
+  "historical_n": 173,
+  "removed_holdout": 5,
+  "stage_b_reserved_overlap": 14
+}

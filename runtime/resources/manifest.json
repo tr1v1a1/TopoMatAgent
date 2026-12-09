@@ -1,0 +1,272 @@
+{
+  "retrieved": "2026-10-20",
+  "kaggle_dataset": "quantllm/mindnone-matgen",
+  "kaggle_version": 5,
+  "reference_csv_rows": 5000,
+  "run": {
+    "checkpoint_relative": "pretrained/0.3.0/chgnet_0.3.0_e29f68s314m37.pth.tar",
+    "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+    "optimizer_defaults": {
+      "fmax": 0.1,
+      "steps": 500,
+      "relax_cell": true
+    }
+  },
+  "files_sha256": {
+    "band_gap_processed_5000.csv": "70080a3d636f0ee8060d050ddc1d1fd9c4a527d734021163711f03fcf2b852f6",
+    "kaggle_v5/README.md": "cf566f657de494e34e8892ee518cd149ddd62b6e29ae705852d2e9eea07074c2",
+    "kaggle_v5/matllmsearch_evaluator/data/2023-02-07-ppd-mp.pkl.gz": "f7fc992230e88dcf26bab2e85fa1ed4fdf6b047c06479bfd8b7a1e003f242d1e",
+    "kaggle_v5/matllmsearch_evaluator/independent_evaluator.py": "dbd404f6a6dfacc2d01a9b64b53cc903ca958b6c2a489fb03f06483638f82665",
+    "kaggle_v5/matllmsearch_evaluator/query_mp.py": "1649727927e341ece785fa63b1b3461b865c5331cad410f82ba3aa271c77832b",
+    "kaggle_v5/matllmsearch_evaluator/requirements.txt": "0d71ab33813e9e70b283a9e51a651e5a6b21fdc1b527b5c38e7988a53c257ee6",
+    "kaggle_v5/matllmsearch_evaluator/utils/__init__.py": "84d450d2a9b3718a30729f54e8dca0807f4ffdf5ec070ac86f68ebeb655ad2a0",
+    "kaggle_v5/matllmsearch_evaluator/utils/e_hull_calculator.py": "c096cf6d8030c28049191b93e27128d4aedb58cc764de873da05aee415206e0b",
+    "kaggle_v5/matllmsearch_evaluator/utils/materials_oracle.py": "3e0be747e1e32ed4dd92a6946d5bf00e7b70c849bc7efa7d15eb1baf22a9a7e8",
+    "kaggle_v5/matllmsearch_evaluator/utils/oracle_base.py": "a40b175b6ad8832f93dbd2643f5c98c68b5593b7b2e88c3a3d77bdd633b52d8b",
+    "kaggle_v5/matllmsearch_evaluator/utils/stability_calculator.py": "98c294aabcf829ee4fbdbcf742e249af1ce3b95bb25ab86183ff6b3aeca8b1cd",
+    "kaggle_v5/matllmsearch_evaluator/utils/structure_evaluator.py": "9254b9d38e43ddc925244c4e523fa44fbac2d6375a56dc1401f69cf665e543ff",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/README.md": "3e9ae694bb909ef9018adde2851283e2824eeed52e1b0f4879f7cd59dbd8c569",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/THIRD_PARTY_LICENSE.txt": "30d52418447cbff307817f1e5c558692e7f8997e51ce4df848848bfac8e21388",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/assets/ele_emb.json": "1052a3b8524eb14e56a17511b0201228a37934d5a78d2a35c509d119bf56a2b1",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/assets/sg_symbol.json": "4cb75c92d6b0826faa23a533db8a72ac0decd65b283e9f57292c7643d045446d",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/assets/spg_dict_newnew.json": "0f98b390f6c7f6d70143b0b5ba2f2cd988583934461d35e232625d5dbbca783d",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/assets/vocab_newnew.json": "00ed9f5db637a4aeb37ba77eff3952515c2227e73cfb300a315c10c93ca4783b",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/models/xbert_topology_classifier.pth": "c3d8376d01c33cb15585b2686764f25c36d345da4dbd2c6148e6bedc6e10ddf3",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/requirements.txt": "14062168795b8701070cf1fcab82e7b11b326a2acfe71a68ff3e894c4bf65bcd",
+    "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/xbert_topology_screen.py": "86408a27cd48323825c80cf32394aae5b87e438dd66368c359280709036fecb1"
+  },
+  "documentation": {
+    "checked_on": "2026-11-18",
+    "path_base": "runtime/resources/ (files_sha256 and files); other_assets paths are explicit",
+    "deployment": "External resources are installed separately and checked by SHA-256. Generation requires an external LLM API account. Independent scoring requires no model API.",
+    "source_groups": {
+      "csv": {
+        "upstream": "https://drive.google.com/file/d/14e5p3EoKzOHqw7hKy8oDsaGPK6gwhnLV/view?usp=sharing",
+        "role": "5000 条参考结构。K52 来源及组成、结构新颖性比较。",
+        "license": "本地资料未确定数据再分发条款。"
+      },
+      "phase": {
+        "upstream": "https://figshare.com/ndownloader/files/48241624",
+        "role": "固定 MP 分解能参考包络，相图序列化数据。",
+        "license": "本地未核实该具体文件的再分发条款。"
+      },
+      "v5": {
+        "upstream": "https://www.kaggle.com/datasets/quantllm/mindnone-matgen/versions/5",
+        "origin": "https://github.com/JingruG/MatLLMSearch/blob/main/README.md",
+        "role": "原版 V5 评估源码、说明或依赖，以各文件实际路径为准。",
+        "license": "具体 V5 分发条款未在本地确认。"
+      },
+      "xbert": {
+        "upstream": "https://www.kaggle.com/datasets/quantllm/mindnone-matgen/versions/5",
+        "origin": "https://github.com/haosheng-21/DC-XB-model",
+        "revision": "88e2b73e5d1864fad4b56e022827a92722f21ab1",
+        "role": "发布者分类器、权重、特征映射、使用说明。",
+        "license": "随附 THIRD_PARTY_LICENSE.txt 标注上游 MIT；其他第三方资产的单独授权不作推断。"
+      }
+    },
+    "files": {
+      "band_gap_processed_5000.csv": {
+        "source_group": "csv",
+        "bytes": 24242778,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/README.md": {
+        "source_group": "v5",
+        "bytes": 6916,
+        "included": false,
+        "checked_against": "V5 ZIP and installed-resource manifest"
+      },
+      "kaggle_v5/matllmsearch_evaluator/data/2023-02-07-ppd-mp.pkl.gz": {
+        "source_group": "phase",
+        "bytes": 220011896,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/matllmsearch_evaluator/independent_evaluator.py": {
+        "source_group": "v5",
+        "bytes": 6373,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/matllmsearch_evaluator/query_mp.py": {
+        "source_group": "v5",
+        "bytes": 2638,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/matllmsearch_evaluator/requirements.txt": {
+        "source_group": "v5",
+        "bytes": 168,
+        "included": false,
+        "checked_against": "V5 ZIP and installed-resource manifest"
+      },
+      "kaggle_v5/matllmsearch_evaluator/utils/__init__.py": {
+        "source_group": "v5",
+        "bytes": 52,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/matllmsearch_evaluator/utils/e_hull_calculator.py": {
+        "source_group": "v5",
+        "bytes": 3583,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/matllmsearch_evaluator/utils/materials_oracle.py": {
+        "source_group": "v5",
+        "bytes": 13995,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/matllmsearch_evaluator/utils/oracle_base.py": {
+        "source_group": "v5",
+        "bytes": 11206,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/matllmsearch_evaluator/utils/stability_calculator.py": {
+        "source_group": "v5",
+        "bytes": 6502,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/matllmsearch_evaluator/utils/structure_evaluator.py": {
+        "source_group": "v5",
+        "bytes": 41068,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/README.md": {
+        "source_group": "xbert",
+        "bytes": 4447,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/THIRD_PARTY_LICENSE.txt": {
+        "source_group": "xbert",
+        "bytes": 1256,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/assets/ele_emb.json": {
+        "source_group": "xbert",
+        "bytes": 46786,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/assets/sg_symbol.json": {
+        "source_group": "xbert",
+        "bytes": 3974,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/assets/spg_dict_newnew.json": {
+        "source_group": "xbert",
+        "bytes": 33787,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/assets/vocab_newnew.json": {
+        "source_group": "xbert",
+        "bytes": 4171,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/models/xbert_topology_classifier.pth": {
+        "source_group": "xbert",
+        "bytes": 8740203,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/requirements.txt": {
+        "source_group": "xbert",
+        "bytes": 48,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      },
+      "kaggle_v5/xbert_topology_screening_bundle_20260828/xbert_topology_screening/xbert_topology_screen.py": {
+        "source_group": "xbert",
+        "bytes": 20405,
+        "included": false,
+        "checked_against": "C4 science/freeze.json"
+      }
+    },
+    "local_checks": {
+      "csv_parsed_records": 5000,
+      "distinct_mbid": 5000,
+      "structure_json_with_lattice_and_sites": 5000,
+      "phase_gzip_crc_and_eof": "passed without unpickling",
+      "phase_uncompressed_bytes": 2005942454,
+      "phase_publisher_md5_matched": "60d19d691fa1d338aa496a40a9641bef",
+      "xbert_class_order": [
+        "trivial",
+        "TI_or_TCI",
+        "TSM"
+      ]
+    },
+    "other_assets": {
+      "k52": {
+        "path": "runtime/data/seeds.json",
+        "frozen_path": "runs/seed_pool_scan_1536_1109_v2/seeds_K52.json",
+        "bytes": 464757,
+        "sha256": "cdb79d1ca1c8c8f7efc0014bf68e1db36131b7cce403c165f1098020d43c519a",
+        "source_group": "csv",
+        "role": "按冻结顺序排列的 52 个谱系起点",
+        "included": true,
+        "license": "派生自参考 CSV，未单独核实再分发条款；沿用既有提交。"
+      },
+      "chgnet": {
+        "path_relative_to_installed_chgnet": "pretrained/0.3.0/chgnet_0.3.0_e29f68s314m37.pth.tar",
+        "package": "chgnet==0.4.2",
+        "model": "CHGNet 0.3.0, MPtrj",
+        "role": "原子能量、力和弛豫",
+        "bytes": 4863221,
+        "sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+        "included": false,
+        "source": "https://pypi.org/project/chgnet/0.4.2/",
+        "license": "包元数据列 Modified BSD；未单独核实此权重的再分发权。"
+      },
+      "kaggle_zip": {
+        "suggested_download_name": "mindnone-matgen-v5.zip",
+        "source": "https://www.kaggle.com/datasets/quantllm/mindnone-matgen/versions/5",
+        "bytes": 9262005,
+        "sha256": "396f8dc8616a73956b1b0327f3aef3a941d0feed4bb947432bdb513fc9262292",
+        "included": false,
+        "role": "安装介质，核对每个所需 ZIP 成员",
+        "license": "按组件分别核实。"
+      },
+      "other_seed_csv": {
+        "name": "band_gap_processed.csv",
+        "source": "https://drive.google.com/file/d/1DqE9wo6dqw3aSLEfBx-_QOdqmtqCqYQ5/view?usp=sharing",
+        "included": false,
+        "required": false,
+        "bytes": null,
+        "sha256": null,
+        "license": "未知",
+        "status": "在项目与 Downloads 未定位，未验证行数或内容；C4 配置没有引用。"
+      }
+    },
+    "blocked_if_missing": {
+      "csv": "generation and complete V5 novelty / SUN",
+      "phase": "generation and V5 stability / SUN",
+      "xbert": "C4 feedback and terminal joint score; standalone ordinary V5 does not need XBERT",
+      "v5": "C4 batch feedback and independent V5",
+      "k52": "fresh generation",
+      "chgnet": "generation and V5 stability"
+    },
+    "reviewer_environment": "评审可在目标机运行 bash generate.sh --check-env 核对资源和 CUDA 环境。"
+  },
+  "phase2_local_phase_artifacts": {
+    "phase76.pkl.gz": {
+      "sha256": "ae0bd981dbad6ea5ed890fa69ee0a6067431eff7da338d37afef663cbb2ad866",
+      "entries": 148479,
+      "elements": 76
+    },
+    "phase58.pkl.gz": {
+      "sha256": "bc59100ba03bd9701db0cc79d147fa7d2a4ba5f388b5865ac7af84733018761b",
+      "entries": 73671,
+      "elements": 58
+    }
+  }
+}

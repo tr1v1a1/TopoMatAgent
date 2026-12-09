@@ -1,0 +1,33 @@
+{
+  "_comment": "结构规则：编辑范围、元素白名单、几何检查和去重容差。",
+  "seed_file": "../data/seeds.json",
+  "operations": ["substitute", "strain", "displace"],
+  "strain_max": 0.03,
+  "displacement_max_A": 0.05,
+  "substitutions": {
+    "Li": ["Na", "K"], "Na": ["Li", "K"], "K": ["Li", "Na"],
+    "Mg": ["Ca", "Sr"], "Ca": ["Mg", "Sr"], "Sr": ["Ca", "Ba"], "Ba": ["Ca", "Sr"],
+    "Al": ["Ga", "In"], "Ga": ["Al", "In"], "In": ["Al", "Ga"],
+    "Si": ["Ge", "Sn"], "Ge": ["Si", "Sn"], "Sn": ["Si", "Ge"],
+    "P": ["As", "Sb"], "As": ["P", "Sb"], "Sb": ["P", "As"],
+    "O": ["S", "Se"], "S": ["O", "Se"], "Se": ["S", "Te"], "Te": ["S", "Se"],
+    "F": ["Cl", "Br"], "Cl": ["F", "Br"], "Br": ["Cl", "I"], "I": ["Cl", "Br"],
+    "Zn": ["Cd"], "Cd": ["Zn"]
+  },
+  "limits": {
+    "max_atoms": 8,
+    "allowed_elements": ["Li", "Na", "K", "Mg", "Ca", "Sr", "Ba", "Al", "Ga", "In", "Si", "Ge", "Sn", "P", "As", "Sb", "O", "S", "Se", "Te", "F", "Cl", "Br", "I", "Zn", "Cd"],
+    "min_volume_per_atom": 5.0,
+    "max_volume_per_atom": 30.0,
+    "min_distance_A": 1.4
+  },
+  "matcher": {
+    "ltol": 0.2,
+    "stol": 0.3,
+    "angle_tol": 5.0,
+    "primitive_cell": true,
+    "scale": true,
+    "attempt_supercell": false,
+    "allow_subset": false
+  }
+}

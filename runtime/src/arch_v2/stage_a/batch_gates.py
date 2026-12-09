@@ -1,0 +1,174 @@
+"""Committed siblings and framework quotas, with speculative reservations isolated to one synchronous batch."""
+
+from collections import Counter
+from pathlib import Path
+
+from arch_v2.assets import read
+from arch_v2.assets import save as write
+from arch_v2.campaign_state import HealthyGate
+from pymatgen.core import Structure
+
+from .framework_plan import IndexedTracker, Reservations, geometry_key
+from .physical_gates import FRAMEWORK_CAP, DynamicJointHull, composition_key
+
+
+class BatchGates:
+    def __init__(self):
+        primitives = {}
+        self.parents = {}
+        self.observations = {}
+        self.current_parents = {}
+        self.observed_keys = {}
+        self.raw, self.input, self.final = (
+            IndexedTracker(primitives) for _ in range(3)
+        )
+        self.hull = DynamicJointHull()
+        self.n = 0
+
+    def begin(self, run, state):
+        entries = state.setdefault("waterfree_entries", [])
+        assert len(entries) == len(state["healthy"])
+        if self.n != len(entries):
+            assert self.n == 0
+            for r in entries:
+                self.record(r)
+        self.observations = state.setdefault("relaxed_children", {})
+        self.materialize(run, state)
+        self.stats = Counter()
+        self.planning = Reservations((self.raw, self.input, self.final))
+        self.reserved = self.raw.fork()
+        self.hull_seconds = []
+
+    def materialize(self, run, state):
+        write(
+            run / "dynamic_hull_entries.json",
+            dict(batch=state["batch"], entries=state["waterfree_entries"]),
+        )
+
+    def parent(self, node):
+        ident = node["id"]
+        if ident not in self.parents:
+            cell = Structure.from_dict(read(Path(node["path"])))
+            key = geometry_key(cell)
+            self.parents[ident] = (key, self.raw.primitive(key, cell), cell)
+        return self.parents[ident]
+
+    def claim(self, cell, ticket=None):
+        if ticket is not None:
+            if ticket.remaining <= 0 or geometry_key(cell) != ticket.parent_key:
+                raise ValueError(
+                    "Dispatch does not belong to the reserved parent geometry"
+                )
+            ticket.remaining -= 1
+        if self.reserved.full(cell) or self.final.full(cell) or self.input.full(cell):
+            self.stats["reject_framework_cap"] += 1
+            self.stats["allocation_framework_cap"] += 1
+            return False
+        self.reserved.add(cell)
+        return True
+
+    def record(self, r):
+        for tracker, field in (
+            (self.raw, "raw"),
+            (self.input, "input"),
+            (self.final, "final"),
+        ):
+            cell = Structure.from_dict(read(r[field]))
+            ident = tracker.add(cell)
+            if tracker.counts[ident] > FRAMEWORK_CAP:
+                raise ValueError("Framework admission exceeded quota")
+        self.hull.add(r["composition"], r["energy_eV_per_atom"])
+        self.n += 1
+
+    def append(self, state, r):
+        self.record(r)
+        state["waterfree_entries"].append(r)
+
+    def observe(self, parent, loc, rejected):
+        group = self.observations.setdefault(
+            parent, {"n": 0, "cap_rejections": 0, "pairs": []}
+        )
+        group["n"] += 1
+        group["cap_rejections"] += int(rejected)
+        pair = [loc["input"], loc["final"]]
+        group["pairs"].append(pair)
+
+    def retire_relaxed(self, parent):
+        group = self.observations.get(parent)
+        if not group or group["n"] < 2 or group["cap_rejections"] < 2:
+            return False
+
+        def saturated(tracker, path):
+            if path not in self.observed_keys:
+                cell = Structure.from_dict(read(path))
+                key = geometry_key(cell)
+                self.observed_keys[path] = (key, tracker.primitive(key, cell))
+            key, prim = self.observed_keys[path]
+            return tracker.counts[tracker.lookup(key, prim)] >= FRAMEWORK_CAP
+
+        return any(
+            all(saturated(tracker, pair[i]) for pair in group["pairs"])
+            for i, tracker in enumerate((self.input, self.final))
+        )
+
+    def gate_class(self, state):
+        gates = self
+
+        class Gate(HealthyGate):
+            def decide(self, outcome, item, remaining):
+                entry = outcome.get("entry") or {}
+                loc = None
+                if entry.get("official_valid"):
+                    if not item.get("input_path") or not item.get("final_path"):
+                        raise ValueError("Valid evaluation lacks geometry")
+                    input_path = Path(item["input_path"])
+                    raw_path = input_path.with_name("raw.json")
+                    loc = dict(
+                        raw=str(raw_path),
+                        input=item["input_path"],
+                        final=item["final_path"],
+                    )
+                    from .diagnostics import condensed
+
+                    if not all(
+                        condensed(Structure.from_dict(read(loc[f])))
+                        for f in ("input", "final")
+                    ):
+                        gates.observe(gates.current_parents[item["id"]], loc, False)
+                        gates.stats["reject_exploded_cell"] += 1
+                        return "reject_exploded_cell"
+                    blocked = any(
+                        tracker.full(Structure.from_dict(read(loc[field])))
+                        for tracker, field in (
+                            (gates.raw, "raw"),
+                            (gates.input, "input"),
+                            (gates.final, "final"),
+                        )
+                    )
+                    gates.observe(gates.current_parents[item["id"]], loc, blocked)
+                    if blocked:
+                        gates.stats["reject_framework_cap"] += 1
+                        gates.stats["final_framework_cap"] += 1
+                        return "reject_framework_cap"
+                decision = super().decide(outcome, item, remaining)
+                if decision == "accepted":
+                    if loc is None:
+                        raise ValueError("Missing admission geometry")
+                    cell = Structure.from_dict(read(loc["final"]))
+                    energy = float(entry["original_energy_eV_per_atom"])
+                    gates.append(
+                        state,
+                        dict(
+                            id=item["id"],
+                            batch=state["batch"] + 1,
+                            root=item["root"],
+                            composition=composition_key(cell),
+                            final_sha256=entry["final"]["sha256"],
+                            energy_eV_per_atom=energy,
+                            total_energy_eV=energy * len(cell),
+                            **loc
+                        ),
+                    )
+                return decision
+
+        return Gate

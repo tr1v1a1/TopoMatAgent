@@ -1,0 +1,8 @@
+/.venv/
+/.api.env
+/runs/
+__pycache__/
+*.pyc
+.DS_Store
+/runtime/resources/*
+!/runtime/resources/manifest.json
