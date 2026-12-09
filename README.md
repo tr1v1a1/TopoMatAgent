@@ -34,6 +34,7 @@
 | 安装后重评归档坐标 | `bash generate.sh --evaluate input.json` |
 | 配置正式生成所用的 API | `bash generate.sh --API setup` |
 | 开始正式生成（默认目标 1,000 个结构） | `bash generate.sh --run` |
+| 使用自定义种子和参考库生成 | `bash generate.sh --run --seeds <seeds.json> --reference <ref.csv>`（详见 [运行指南](docs/usage.md)） |
 
 ## 相关工作与上游来源 / References 
 
