@@ -195,7 +195,10 @@
     <h1>搜索方法</h1>
     <p>本页说明如何依次扫描 400 个开发集可选种子，通过对称轨道替换、物理预筛与语言模型排序迭代生成 1,000 个有效结构。整条决策链路遵循“快速枚举 ≤ 36 → 上屏 ≤ 24 → 模型排序 ≤ 6 → 常规派发 ≤ 4（回访 ≤ 1）”，语言模型仅从菜单编号中选择，不能直接修改原子坐标或绕过物理与配额约束。</p>
     <p class="hint">400 个种子取自 5,000 条样本中的 4,187 条开发集（180 TI/TCI、180 TSM、40 有带隙平庸，初始骨架 284 类）。终版 400 个种子与终版 3,874 条带隙训练数据排除了 813 条留出与 313 条保留开发记录；终版搜索中 236 个种子有正式尝试、221 个产出有效结构、183 个产出严格命中（总计 1,115 次正式尝试得 655 个严格命中，尝试级收率 58.7%）。</p>
-    <div id="flow"></div>
+    <figure id="flow" class="chart arch-figure">
+      <figcaption>系统三层架构与物理反馈闭环</figcaption>
+      <img src="assets/architecture.svg" alt="TopoMatAgent 三层物理反馈闭环架构：Crystal Seed Pool → 01 Search Controller → 02 Physics-Guided Decision → 03 Scientific Execution（含 Physics Feedback 闭环）→ Final Candidates &amp; Validation">
+    </figure>
 
     <div class="mechanism-grid">
       <article class="mechanism" id="method-seed">

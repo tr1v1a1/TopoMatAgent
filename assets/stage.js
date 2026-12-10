@@ -652,75 +652,7 @@ bars(
     '第一行按结构计（655 个结构对应 584 个化学式），其余各行按不重复化学式计。'
 );
 
-//============================================================
-//                       搜索方法页：闭环流程图
-//============================================================
-const stages = [
-    ['1. 选择种子', '依次扫描 400 个可选种子'],
-    ['2. 列出替换方案', '单点、整轨道、双轨道'],
-    ['3. 物理预筛', '磁矩、电子数、能量、结构'],
-    ['4. 语言模型排序', '仅从上屏 ≤ 24 项中选号'],
-    ['5. 弛豫与评估', '4 常驻物理进程并行计算'],
-    ['6. 记录与反馈', '更新相图、骨架计数、得分']
-];
-const flowSummary = '一轮搜索闭环：' + stages.map(([t, s]) => t + '（' + s + '）').join(' → ');
-const flowFigure = plot('flow', '一轮搜索的流程', (s, width) => {
-    const compact = width < 810;
-    const margin = compact ? 8 : 12;
-    const gap = compact ? 30 : 42;
-    const box = compact ? width - 34 : (width - 2 * margin - 2 * gap) / 3;
-    const height = 80;
-    const positions = stages.map((_, i) => {
-        const col = i < 3 ? i : 5 - i;
-        return [compact ? margin : margin + col * (box + gap), 8 + (compact ? i : Number(i >= 3)) * (height + gap)];
-    });
-    function arrow(x1, y1, x2, y2, stroke = '#8a877d') {
-        svgNode('line', {x1, y1, x2, y2, stroke, 'stroke-width': 2, 'stroke-linecap': 'round'}, s);
-        const a = Math.atan2(y2 - y1, x2 - x1), sz = 7;
-        const p1 = (x2 - sz * Math.cos(a - .45)) + ',' + (y2 - sz * Math.sin(a - .45));
-        const p2 = (x2 - sz * Math.cos(a + .45)) + ',' + (y2 - sz * Math.sin(a + .45));
-        svgNode('polygon', {points: x2 + ',' + y2 + ' ' + p1 + ' ' + p2, fill: stroke}, s);
-    }
-    stages.forEach(([title, sub], i) => {
-        const [x, y] = positions[i];
-        const isModelStep = i === 3;
-        svgNode('rect', {
-            x, y, width: box, height, rx: 10,
-            fill: isModelStep ? '#f7ebe4' : '#f0eee6',
-            stroke: isModelStep ? '#d97757' : '#dcd8cc',
-            'stroke-width': isModelStep ? 1.8 : 1
-        }, s);
-        txt(s, x + box / 2, y + 33, title, 'middle', 18, INK);
-        txt(s, x + box / 2, y + 58, sub, 'middle', 15, MUTED);
-        if (compact && i < stages.length - 1) arrow(x + box / 2, y + height + 5, x + box / 2, y + height + gap - 5);
-        if (!compact) {
-            if (i < 2) arrow(x + box + 6, y + height / 2, x + box + gap - 6, y + height / 2);
-            if (i === 2) arrow(x + box / 2, y + height + 6, x + box / 2, y + height + gap - 6);
-            if (i === 3 || i === 4) arrow(x - 6, y + height / 2, x - gap + 6, y + height / 2);
-            if (i === 5) arrow(x + box / 2, y - 6, x + box / 2, y - gap + 6, '#c96442');
-        }
-    });
-    if (compact) {
-        const edge = margin + box, side = width - 6, y = positions[5][1] + height / 2;
-        svgNode('path', {d: 'M' + edge + ' ' + y + ' H' + side + ' V48 H' + (edge + 6),
-            fill: 'none', stroke: '#c96442', 'stroke-width': 2}, s);
-        arrow(edge + 12, 48, edge + 2, 48, '#c96442');
-    }
-    return positions[5][1] + height + 8;
-}, flowSummary);
-const flowLegend = el('div', '', flowFigure);
-flowLegend.className = 'legend';
-for (const [bg, border, label] of [
-    ['#f7ebe4', '#d97757', '调用语言模型（仅第 4 步，8 并发选号通道）'],
-    ['#f0eee6', '#dcd8cc', '确定性程序与 4 常驻物理计算进程']
-]) {
-    const item = el('span', '', flowLegend);
-    const sw = el('i', '', item);
-    sw.className = 'legend-swatch';
-    sw.style.background = bg;
-    sw.style.borderColor = border;
-    item.append(label);
-}
+// 搜索方法页的三层架构图直接由 report.html 中的 assets/architecture.svg 静态嵌入。
 
 // 随包字体加载完成后重绘仍在 DOM 中的图表，使柱状图标签按实际字体测宽
 if (document.fonts) document.fonts.ready.then(() => { for (const f of activeLayouts.values()) f(); });

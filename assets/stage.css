@@ -180,6 +180,7 @@ li::marker { color: var(--muted); }
 figcaption { font-size: 18px; font-weight: 600; line-height: 1.5; }
 .chart svg { display: block; width: 100%; height: auto; font-family: var(--font-ui); }
 .chart > svg { margin-top: 16px; }
+.arch-figure img { display: block; width: 100%; max-width: 680px; height: auto; margin: 16px auto 0; }
 .chart-foot { margin-top: 10px; font-family: var(--font-ui); font-size: 15px; color: var(--muted); line-height: 1.55; text-align: left; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 23px; border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; color: var(--muted); font-size: 15px; }
 .legend span { display: inline-flex; align-items: center; gap: 7px; }
